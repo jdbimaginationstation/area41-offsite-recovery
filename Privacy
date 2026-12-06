@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | AREA41 Offsite Recovery</title>
+    <style>
+        body {
+            background: #0b1220;
+            color: #e2e8f0;
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 30px;
+            line-height: 1.7;
+        }
+        h1 { color: #38bdf8; }
+        h2 { color: #94a3b8; }
+        a { color: #38bdf8; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p>AREA41 Offsite Recovery</p>
+    <p>Effective December 6, 2026</p>
+
+    <h2>Application Purpose</h2>
+    <p>AREA41 Offsite Recovery is a private,
+    single-user backup and disaster recovery utility
+    intended for personally owned computer systems.</p>
+
+    <h2>Google User Data</h2>
+    <p>The application is designed to request limited
+    Google Drive access to create, read, manage and
+    verify backup files associated with the application.</p>
+
+    <h2>Use of Information</h2>
+    <p>Google Drive access is used solely for backup,
+    storage, integrity verification and disaster recovery.
+    The application does not use Google user data for
+    advertising, analytics, profiling or artificial
+    intelligence model training.</p>
+
+    <h2>Data Storage and Security</h2>
+    <p>Recovery files are intended to be encrypted
+    locally before transfer to the authorized user's
+    Google Drive account. Authentication credentials
+    and encryption keys are intended to be maintained
+    in restricted storage.</p>
+
+    <h2>Data Sharing</h2>
+    <p>Google user data is not sold or shared with
+    unrelated third parties. Google Drive is used
+    as the authorized cloud storage provider.</p>
+
+    <h2>Data Retention and Deletion</h2>
+    <p>The system owner controls backup retention.
+    Backup files can be deleted through Google Drive.
+    The system owner may revoke application access
+    through Google Account security settings.</p>
+
+    <h2>Google API Compliance</h2>
+    <p>The application's use and transfer of information
+    received from Google APIs will adhere to the
+    Google API Services User Data Policy, including
+    applicable Limited Use requirements.</p>
+
+    <h2>Contact</h2>
+    <p>Privacy inquiries may be submitted to the
+    repository owner through the project's
+    <a href="https://github.com/jdbimaginationstation/area41-offsite-recovery/issues">
+    GitHub issue page</a>. Do not include credentials
+    or private backup data in public issues.</p>
+
+    <p><a href="index.html">Return to Homepage</a></p>
+</body>
+</html>
