@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | AREA41 Offsite Recovery</title>
+    <style>
+        body {
+            background: #0b1220;
+            color: #e2e8f0;
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 30px;
+            line-height: 1.7;
+        }
+        h1 { color: #38bdf8; }
+        h2 { color: #94a3b8; }
+        a { color: #38bdf8; }
+    </style>
+</head>
+<body>
+    <h1>Terms of Service</h1>
+    <p>AREA41 Offsite Recovery</p>
+    <p>Effective December 6, 2026</p>
+
+    <h2>Authorized Use</h2>
+    <p>AREA41 Offsite Recovery is a private utility
+    intended solely for the authorized system owner's
+    personal backup and disaster recovery purposes.</p>
+
+    <h2>Google Drive Access</h2>
+    <p>The application requires authorized Google Drive
+    access for its backup storage and recovery functions.
+    Access may be revoked by the account owner at any time.</p>
+
+    <h2>System Owner Responsibilities</h2>
+    <p>The system owner is responsible for maintaining
+    secure credentials, encryption recovery keys,
+    appropriate backup retention and periodic recovery
+    verification.</p>
+
+    <h2>Availability</h2>
+    <p>The utility is provided as a personal-use tool.
+    Backup success and recovery availability depend
+    on system health, storage capacity, network access
+    and third-party service availability.</p>
+
+    <h2>No Commercial Service</h2>
+    <p>This application is not offered as a commercial
+    backup service or a publicly available subscription
+    product.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>Use of Google Drive remains subject to Google's
+    applicable terms and policies.</p>
+
+    <p><a href="privacy.html">Privacy Policy</a> |
+    <a href="index.html">Return to Homepage</a></p>
+</body>
+</html>
